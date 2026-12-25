@@ -1,0 +1,47 @@
+# Dependencias de Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Compilación y artefactos Web
+dist-web/
+build/
+.output/
+
+# Compilación y artefactos Rust / Tauri
+src-tauri/target/
+src-tauri/Cargo.lock
+
+# Artefactos finales de distribución (preservar estructura)
+dist/*
+!dist/.gitkeep
+
+# Entornos y variables sensibles
+.env
+.env.*
+!.env.example
+*.local
+
+# Logs y diagnósticos temporales
+*.log
+logs/
+
+# Editores y sistemas operativos
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+*.sublime-project
+*.sublime-workspace
+
+# Temporales de pruebas y cobertura
+coverage/
+.nyc_output/
+*.lcov
+*.ico
